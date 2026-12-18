@@ -10,11 +10,11 @@
 .team-item {
   flex-basis: calc((100% - 72px) / 4);
   background-color: #ffffff;
+  border-radius: 0 0 4px 4px;
 }
 
 .team-info {
-  padding-top: 32px;
-  padding-bottom: 32px;
+  padding: 32px 16px;
 }
 
 .team-name {
